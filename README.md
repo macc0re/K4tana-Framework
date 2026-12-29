@@ -1,2 +1,81 @@
-# K4tana-Framework
-Experimental framework for DarkSword and Terminus integration research.
+# K4tana Framework
+
+**K4tana** is an experimental research framework exploring the compatibility and potential coordination of existing iOS research components, with an initial focus on **DarkSword** and **Terminus**.
+
+The project does not claim to introduce a new exploit, jailbreak, or vulnerability. Its purpose is to evaluate whether these independently developed components offer complementary capabilities, overlap, or present compatibility constraints when studied in a common research environment.
+
+> **Status: Concept / early research.** No working DarkSword–Terminus integration is currently verified by this project.
+
+## Goals
+
+- Establish a clear, device- and OS-specific compatibility record.
+- Study the documented capabilities and prerequisites of each component.
+- Identify potential overlap, incompatibilities, and stability concerns.
+- Compare individual component results with any future coordinated research results.
+- Keep findings reproducible, clearly sourced, and separated from assumptions.
+
+## Conceptual Architecture
+
+| Component | Responsibility |
+| --- | --- |
+| **Framework Core** | Project structure, configuration, and coordination of research modules. |
+| **DarkSword Module** | Records and evaluates DarkSword-related compatibility as a separate component. |
+| **Terminus Module** | Records and evaluates Terminus-related compatibility as a separate component. |
+| **Compatibility Layer** | Organizes comparison of component requirements and supported environments. |
+| **Environment Profile** | Records device model, SoC, iOS version, and build information. |
+| **Stability & Results** | Tracks test outcomes, reliability observations, and known limitations. |
+
+This is a proposed architecture, not a description of implemented functionality. Components will remain independently evaluated unless evidence supports a safe and reliable form of coordination.
+
+## Research Approach
+
+K4tana will distinguish between three possible outcomes:
+
+1. **Complementary:** the components have distinct capabilities that may provide additional research value together.
+2. **Overlapping:** the components provide similar capabilities, so combining them may offer little benefit.
+3. **Incompatible:** their requirements or behavior conflict, making coordination impractical or unreliable.
+
+A combined result will not be considered successful merely because both component names appear in the same project. Any conclusion must be supported by repeatable evidence and an explicit test environment.
+
+## Compatibility Records
+
+Results should identify, at minimum:
+
+- Device model and SoC
+- Exact iOS version and build
+- Component and version being evaluated
+- Test environment and relevant prerequisites
+- Outcome: **Not Tested**, **Experimental**, **Verified**, or **Unsupported**
+- Evidence, date, and known limitations
+
+Compatibility on one device or OS build must not be assumed to apply to other configurations.
+
+## Current Scope
+
+- **Platform focus:** iOS research
+- **Initial components:** DarkSword and Terminus
+- **Reference environment:** to be documented per test; no universal compatibility is claimed
+- **Implementation status:** not yet verified
+
+## Roadmap
+
+- [ ] Define the project structure and research record format.
+- [ ] Document the known prerequisites and compatibility boundaries of each component.
+- [ ] Establish separate baseline records for DarkSword and Terminus.
+- [ ] Compare their requirements and documented capabilities.
+- [ ] Evaluate whether a coordinated architecture is technically justified.
+- [ ] Publish reproducible findings and update compatibility records.
+
+Roadmap items describe research intentions, not promised capabilities.
+
+## Safety and Scope
+
+This repository is intended for responsible platform research, documentation, and controlled compatibility evaluation on devices the researcher is authorized to test. It is not a guide to bypassing platform protections, deploying exploit chains, or modifying devices through unverified procedures. Preserve device data and use appropriate backups before any device research.
+
+## Disclaimer
+
+K4tana is an independent experimental project and is not affiliated with or endorsed by Apple, the developers of DarkSword, or the developers of Terminus. Names are used only to identify the research components being discussed. All trademarks belong to their respective owners.
+
+---
+
+**K4tana Framework** — *Exploring compatibility. Measuring results. Separating evidence from assumptions.*
