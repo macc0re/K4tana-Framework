@@ -12,7 +12,7 @@ The project does not claim to introduce a new exploit, jailbreak, or vulnerabili
 | --- | --- | --- |
 | [Terminus](Documentation/TERMINUS.md) | Available | High-level overview, upstream scope, and downstream reference notes. |
 | [DarkSword](Documentation/DARKSWORD.md) | Available | Research overview, public project scope, and reported iOS 17.7 compatibility. |
-| Lara | Planned | Downstream implementation reference. |
+| [Lara](Documentation/LARA.md) | Available | Upstream DarkSword-based toolbox, Lara F2 distinction, and reported iOS 17.7 observations. |
 | Cyanide | Planned | Downstream integration reference. |
 | [Compatibility](Documentation/COMPATIBILITY.md) | Available | Device- and build-specific evidence records, including reported iOS 17.7 observations. |
 | Architecture | Planned | K4tana's conceptual framework design. |
