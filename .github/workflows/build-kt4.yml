@@ -1,0 +1,65 @@
+name: Build KT4 IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "KT4/**"
+      - "K4tanaCore/**"
+      - "project.yml"
+      - "scripts/**"
+      - ".github/workflows/build-kt4.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build unsigned iOS app
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode_16.4.app/Contents/Developer
+          xcodebuild -version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build KT4
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project KT4.xcodeproj \
+            -scheme KT4 \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          APP_PATH="build/DerivedData/Build/Products/Release-iphoneos/KT4.app"
+          test -d "$APP_PATH"
+          mkdir -p build/ipa/Payload
+          cp -R "$APP_PATH" build/ipa/Payload/KT4.app
+          cd build/ipa
+          /usr/bin/zip -qry ../../KT4-unsigned.ipa Payload
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: KT4-unsigned-ipa
+          path: KT4-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14
