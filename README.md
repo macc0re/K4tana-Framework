@@ -4,7 +4,7 @@
 
 The project does not claim to introduce a new exploit, jailbreak, or vulnerability. Its purpose is to evaluate whether these independently developed components offer complementary capabilities, overlap, or present compatibility constraints when studied in a common research environment.
 
-> **Status: Concept / early research.** No working DarkSword–Terminus integration is currently verified by this project.
+> **Status: Early implementation.** The research core and initial KT4 SwiftUI source scaffold are present. No working DarkSword–Terminus integration is verified by this project.
 
 ## Documentation
 
@@ -18,6 +18,13 @@ The project does not claim to introduce a new exploit, jailbreak, or vulnerabili
 | [Architecture](Documentation/ARCHITECTURE.md) | Available | Conceptual modules, evidence model, and compatibility research workflow. |
 
 New documentation must be added to this index in the same change that publishes the document. Statuses describe documentation availability, not exploit functionality or device compatibility.
+
+## Initial Implementation
+
+- `K4tanaCore/` — Swift package with research models and a component registry.
+- `KT4/` — initial SwiftUI test-app source scaffold with Overview, Components, Compatibility, and Logs tabs.
+
+The current app scaffold is a metadata and evidence interface only. It does not execute exploits or modify iOS. An Xcode project and device-build validation are still pending.
 
 ## Goals
 
@@ -72,7 +79,8 @@ Compatibility on one device or OS build must not be assumed to apply to other co
 
 ## Roadmap
 
-- [ ] Define the project structure and research record format.
+- [x] Define the initial project structure and research record models.
+- [ ] Create and validate a launchable Xcode project for KT4.
 - [ ] Document the known prerequisites and compatibility boundaries of each component.
 - [ ] Establish separate baseline records for DarkSword and Terminus.
 - [ ] Compare their requirements and documented capabilities.
