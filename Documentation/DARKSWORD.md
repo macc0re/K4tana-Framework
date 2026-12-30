@@ -72,3 +72,22 @@ DarkSword and Terminus remain separate research components in K4tana. Their comp
 ---
 
 *This document summarizes public project descriptions and user-reported compatibility observations. It is not an exploit deployment guide.*
+
+## Additional user-provided evidence — Lara on iOS 17.7
+
+The user supplied two additional screenshots from the Lara application, associated by the user with the DarkSword variant. The earlier device information screenshot identifies the test environment as an iPhone 13 Pro (`iPhone14,2`) running iOS 17.7 (`21H16`).
+
+### Visible application states
+
+- The Lara status screen displays checkmarks beside **Run Exploit**, **Initialize System**, and **Initialize RemoteCall**.
+- The same screen displays a warning that RemoteCall may be relatively unstable.
+- A separate screenshot shows Lara's file browser open at `/var`, listing system directories including `audit`, `containers`, `datamigrator`, `db`, and `hardware`.
+
+### Evidence classification
+
+These screenshots support the claim that the application displayed completed states for the listed stages and showed a file-browser view of `/var`. They do not independently reveal the internal backend identity or prove the exact implementation path. The DarkSword attribution is based on the user's identification of the installed Lara variant.
+
+The user also reports successful use of **EU Enabler** and **3 App Limit Bypass** in this test environment. Those feature results are user-reported; the supplied screenshots do not show their individual controls or result screens.
+
+This evidence supplements, but does not replace, the original compatibility record. It remains a device- and build-specific observation, not a general compatibility guarantee.
+
