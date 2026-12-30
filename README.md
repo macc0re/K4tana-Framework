@@ -15,7 +15,7 @@ The project does not claim to introduce a new exploit, jailbreak, or vulnerabili
 | [Lara](Documentation/LARA.md) | Available | Upstream DarkSword-based toolbox, Lara F2 distinction, and reported iOS 17.7 observations. |
 | [Cyanide](Documentation/CYANIDE.md) | Available | Public project scope, DarkSword relationship, and separately identified user-tested variants. |
 | [Compatibility](Documentation/COMPATIBILITY.md) | Available | Device- and build-specific evidence records, including reported iOS 17.7 observations. |
-| Architecture | Planned | K4tana's conceptual framework design. |
+| [Architecture](Documentation/ARCHITECTURE.md) | Available | Conceptual modules, evidence model, and compatibility research workflow. |
 
 New documentation must be added to this index in the same change that publishes the document. Statuses describe documentation availability, not exploit functionality or device compatibility.
 
