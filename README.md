@@ -11,7 +11,7 @@ The project does not claim to introduce a new exploit, jailbreak, or vulnerabili
 | Document | Status | Description |
 | --- | --- | --- |
 | [Terminus](Documentation/TERMINUS.md) | Available | High-level overview, upstream scope, and downstream reference notes. |
-| DarkSword | Planned | Research overview and documented compatibility boundaries. |
+| [DarkSword](Documentation/DARKSWORD.md) | Available | Research overview, public project scope, and reported iOS 17.7 compatibility. |
 | Lara | Planned | Downstream implementation reference. |
 | Cyanide | Planned | Downstream integration reference. |
 | [Compatibility](Documentation/COMPATIBILITY.md) | Available | Device- and build-specific evidence records, including reported iOS 17.7 observations. |
