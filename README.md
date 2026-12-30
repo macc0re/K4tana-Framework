@@ -6,6 +6,19 @@ The project does not claim to introduce a new exploit, jailbreak, or vulnerabili
 
 > **Status: Concept / early research.** No working DarkSword–Terminus integration is currently verified by this project.
 
+## Documentation
+
+| Document | Status | Description |
+| --- | --- | --- |
+| [Terminus](Documentation/TERMINUS.md) | Available | High-level overview, upstream scope, and downstream reference notes. |
+| DarkSword | Planned | Research overview and documented compatibility boundaries. |
+| Lara | Planned | Downstream implementation reference. |
+| Cyanide | Planned | Downstream integration reference. |
+| Compatibility | Planned | Device- and build-specific evidence records. |
+| Architecture | Planned | K4tana's conceptual framework design. |
+
+New documentation must be added to this index in the same change that publishes the document. Statuses describe documentation availability, not exploit functionality or device compatibility.
+
 ## Goals
 
 - Establish a clear, device- and OS-specific compatibility record.
