@@ -23,8 +23,11 @@ New documentation must be added to this index in the same change that publishes 
 
 - `K4tanaCore/` — Swift package with research models and a component registry.
 - `KT4/` — initial SwiftUI test-app source scaffold with Overview, Components, Compatibility, and Logs tabs.
+- `project.yml` — XcodeGen project configuration.
+- `.github/workflows/build-kt4.yml` — GitHub Actions build and unsigned IPA artifact workflow.
+- `scripts/package-unsigned-ipa.sh` — reusable unsigned IPA packaging helper.
 
-The current app scaffold is a metadata and evidence interface only. It does not execute exploits or modify iOS. An Xcode project and device-build validation are still pending.
+The current app scaffold is a metadata and evidence interface only. It does not execute exploits or modify iOS. The repository now includes an XcodeGen project specification and a GitHub Actions workflow that builds an unsigned IPA; the first CI run is still required to validate the build.
 
 ## Goals
 
@@ -80,7 +83,8 @@ Compatibility on one device or OS build must not be assumed to apply to other co
 ## Roadmap
 
 - [x] Define the initial project structure and research record models.
-- [ ] Create and validate a launchable Xcode project for KT4.
+- [x] Add XcodeGen configuration and GitHub Actions unsigned IPA workflow.
+- [ ] Validate the first CI build and fix any compiler or packaging issues.
 - [ ] Document the known prerequisites and compatibility boundaries of each component.
 - [ ] Establish separate baseline records for DarkSword and Terminus.
 - [ ] Compare their requirements and documented capabilities.
