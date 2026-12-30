@@ -1,0 +1,29 @@
+name: KT4
+options:
+  bundleIdPrefix: com.maccore
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+packages:
+  K4tanaCore:
+    path: K4tanaCore
+targets:
+  KT4:
+    type: application
+    platform: iOS
+    sources:
+      - path: KT4
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maccore.kt4
+        PRODUCT_NAME: KT4
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: KT4
+        TARGETED_DEVICE_FAMILY: "1,2"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_ALLOWED: NO
+    dependencies:
+      - package: K4tanaCore
+        product: K4tanaCore
